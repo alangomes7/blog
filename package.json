@@ -20,7 +20,7 @@
     "better-sqlite3": "^12.5.0",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
-    "dompurify": "^3.3.1",
+    "dompurify": "^3.3.3",
     "drizzle-orm": "^0.45.1",
     "lucide-react": "^0.562.0",
     "marked": "^17.0.1",
